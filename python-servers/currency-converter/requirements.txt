@@ -1,0 +1,2 @@
+model-context-protocol>=0.1.0
+uvicorn>=0.30.0

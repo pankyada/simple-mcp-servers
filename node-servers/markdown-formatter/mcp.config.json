@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "markdown-formatter": {
+      "command": "npm",
+      "args": ["run", "start"],
+      "transport": "stdio",
+      "description": "Formats unstructured text into Markdown blocks.",
+      "previewFeatures": ["gpt-5-codex-preview-for-all-clients"]
+    }
+  }
+}

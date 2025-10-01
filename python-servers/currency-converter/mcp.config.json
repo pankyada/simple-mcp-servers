@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "currency-converter": {
+      "command": "python",
+      "args": ["server.py"],
+      "transport": "streamable-http",
+      "environment": {
+        "PORT": "3052"
+      },
+      "description": "Converts between demo currency rates using Streamable HTTP.",
+      "previewFeatures": ["gpt-5-codex-preview-for-all-clients"]
+    }
+  }
+}

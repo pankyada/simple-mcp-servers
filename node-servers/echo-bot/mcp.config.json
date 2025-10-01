@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "echo-bot": {
+      "command": "npm",
+      "args": ["run", "start"],
+      "transport": "stdio",
+      "description": "Echo MCP server for training labs.",
+      "previewFeatures": ["gpt-5-codex-preview-for-all-clients"]
+    }
+  }
+}

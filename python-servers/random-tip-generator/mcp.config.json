@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "random-tip-generator": {
+      "command": "python",
+      "args": ["server.py"],
+      "transport": "streamable-http",
+      "environment": {
+        "PORT": "3051"
+      },
+      "description": "Streams random productivity tips over HTTP.",
+      "previewFeatures": ["gpt-5-codex-preview-for-all-clients"]
+    }
+  }
+}

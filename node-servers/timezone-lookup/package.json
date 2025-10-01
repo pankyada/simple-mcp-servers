@@ -1,0 +1,23 @@
+{
+  "name": "mcp-timezone-lookup",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "MCP server exposing a current-time lookup tool over Streamable HTTP.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "reset": "rm -rf node_modules package-lock.json"
+  },
+  "keywords": [
+    "mcp",
+    "timezone",
+    "http"
+  ],
+  "license": "MIT",
+  "dependencies": {
+  "@modelcontextprotocol/sdk": "^1.18.2",
+    "express": "^4.19.2",
+    "zod": "^3.23.8"
+  }
+}

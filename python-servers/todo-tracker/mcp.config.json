@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "todo-tracker": {
+      "command": "python",
+      "args": ["server.py"],
+      "transport": "stdio",
+      "description": "Manages an in-memory todo list for stdio training reps.",
+      "previewFeatures": ["gpt-5-codex-preview-for-all-clients"]
+    }
+  }
+}

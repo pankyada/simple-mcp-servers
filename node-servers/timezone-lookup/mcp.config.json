@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "timezone-lookup": {
+      "command": "npm",
+      "args": ["run", "start"],
+      "transport": "streamable-http",
+      "environment": {
+        "PORT": "3050"
+      },
+      "description": "Returns the current time for well-known cities via Streamable HTTP.",
+      "previewFeatures": ["gpt-5-codex-preview-for-all-clients"]
+    }
+  }
+}
